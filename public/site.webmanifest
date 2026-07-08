@@ -1,0 +1,17 @@
+{
+  "name": "Soul AI",
+  "short_name": "Soul AI",
+  "description": "Talk to AI versions of the people you trust — streaming mentorship, 24/7.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#1a1a2e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
